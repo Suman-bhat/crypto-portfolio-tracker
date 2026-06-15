@@ -10,8 +10,10 @@ export const fetchTopCoins = async () => {
             per_page: 20,
             page: 1,
             sparkline: false,
-            price_change_percentage: '24h',
         },
+        headers: {
+            'x-cg-demo-api-key': 'CG-GwctjcftCme6CJ7Hf9dBaRD6'
+        }
     })
     return response.data
 }
@@ -25,6 +27,9 @@ export const fetchCoinHistory = async (coinId) => {
                 days: 7,
                 interval: 'daily',
             },
+            headers: {
+                'x-cg-demo-api-key': 'CG-GwctjcftCme6CJ7Hf9dBaRD6'
+            }
         }
     )
     return response.data
